@@ -1,0 +1,13 @@
+version: 2
+
+models:
+  - name: example_model
+    description: Starter model used to verify dbt parsing and Agents Schema ingestion.
+    columns:
+      - name: id
+        description: Stable identifier for the starter row.
+        tests:
+          - not_null
+          - unique
+      - name: description
+        description: Placeholder text for the starter model.

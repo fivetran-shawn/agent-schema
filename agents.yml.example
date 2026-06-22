@@ -1,0 +1,17 @@
+# Copy this file to agents.yml and fill in the section for your warehouse.
+# agents.yml is ignored by git because it can contain local connection names or tokens.
+
+agents_schema_name: agents
+
+# Snowflake analyst skill:
+# snow_cli_connection: my_snowflake_connection
+
+# Databricks analyst skill:
+# host: dbc-abc123.cloud.databricks.com
+# http_path: /sql/1.0/warehouses/abc123
+# catalog: main
+# token: your-personal-access-token
+
+# BigQuery analyst skill:
+# project_id: my-gcp-project
+# location: US

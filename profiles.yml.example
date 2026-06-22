@@ -1,0 +1,14 @@
+agent_schema:
+  target: dev
+  outputs:
+    dev:
+      type: snowflake
+      account: abc123
+      user: AGENTS_SCHEMA_BOT
+      role: TRANSFORMER
+      warehouse: COMPUTE_WH
+      database: ANALYTICS
+      schema: DBT_DEV
+      threads: 4
+      private_key_path: /path/to/rsa_key.p8
+      private_key_passphrase: optional-passphrase
